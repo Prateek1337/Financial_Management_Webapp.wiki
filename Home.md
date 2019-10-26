@@ -4,3 +4,5 @@ Links to refer
 - navbar - https://bootsnipp.com/snippets/depAz (with notification)
 https://startbootstrap.com/templates/scrolling-nav/
 https://azmind.com/bootstrap-navbar-menu/
+
+-notification:https://mdbootstrap.com/docs/jquery/javascript/notifications/
